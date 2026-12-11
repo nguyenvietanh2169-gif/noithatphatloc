@@ -23,6 +23,11 @@
   ],
   "redirects": [
     {
+      "source": "/ghe-giam-doc-lung-go-gd8134-td/",
+      "destination": "/",
+      "permanent": true
+    },
+    {
       "source": "/(.*)",
       "has": [
         {
